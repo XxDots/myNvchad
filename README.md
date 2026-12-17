@@ -5,7 +5,7 @@
 - So you can delete the .git from this repo ( when you clone it locally ) or fork it :)
 
 # Quick run:
-- just copy-paste to your configuration path "~/.config/nvim" // example-only
+- just copy-paste to your configuration path `~/.config/nvim` // example-only
 
 # Credits
 
